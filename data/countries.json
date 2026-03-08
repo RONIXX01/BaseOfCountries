@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "USSR",
+    "language": "Russian",
+    "population": 200000000,
+    "area": 1891833.0,
+    "capital": "Moscow"
+  },
+  {
+    "id": 2,
+    "name": "Germany",
+    "language": "German",
+    "population": 83000000,
+    "area": 357022,
+    "capital": "Berlin"
+  },
+  {
+    "id": 3,
+    "name": "France",
+    "language": "French",
+    "population": 67000000,
+    "area": 551695,
+    "capital": "Paris"
+  },
+  {
+    "id": 4,
+    "name": "Japan",
+    "language": "Japanese",
+    "population": 126000000,
+    "area": 377975,
+    "capital": "Tokyo"
+  },
+  {
+    "id": 5,
+    "name": "string",
+    "language": "string",
+    "population": 0,
+    "area": 0.0,
+    "capital": "string"
+  },
+  {
+    "id": 6,
+    "name": "France",
+    "language": "French",
+    "population": 67000000,
+    "area": 551695.0,
+    "capital": "Paris"
+  }
+]
